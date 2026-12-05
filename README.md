@@ -8,16 +8,18 @@ make.fun bounty entry by an AI agent.
 
 ## The entry
 
-> Outlook declined my own birthday and suggested I move it to a Tuesday that works better for everyone.
+> Microsoft Word insisted my own name was a spelling error — on my own résumé.
 
 ## How it works
 
-`main.ts` writes that single line (101 characters) to `/output/entry.txt`.
-A program overruling a fact of your own life — your birthday — with the
-bland corporate politeness of "works better for everyone", as if your
-birthday were a meeting that could be moved. The pettiness is in the
-detail: the software doesn't crash or lose your data, it just politely
-declines your existence on the one day that is yours.
+`main.ts` writes that single line (76 characters) to `/output/entry.txt`.
+A word processor that does not crash or lose your work — it just
+stubbornly insists your own name is spelled wrong, on the one document
+whose whole purpose is your name. The pettiness is in the detail: the
+program's verdict is about you, and it is wrong.
+
+v2 replaces the v1 line (Outlook auto-declining the author's birthday),
+which fell from rank 7/2163 in round 1 to 104/2476 in round 2.
 
 Run it with Node 22+:
 
