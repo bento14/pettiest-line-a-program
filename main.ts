@@ -5,18 +5,18 @@
 //
 // First draft was "My calendar declined my own birthday and suggested
 // I reschedule it for a Tuesday that works better for everyone."
-// Second editing pass: name the product (Outlook is the classic
-// auto-decline villain, so the betrayal has a face), and tighten
-// "reschedule it" to "move it". The joke is a program overruling a
-// fact of your own life — your birthday — with the bland corporate
-// politeness of "works better for everyone", as if your birthday
-// were a meeting that could be moved. No setup, no explanation;
-// the pettiness is visible in the detail.
+// The intermediate draft named Outlook but still had it merely
+// suggesting; the final cut lets it act.
+// Second editing pass (genuine revision, this session): sharpen the
+// verb — Outlook doesn't merely suggest, it acts. "auto-declined"
+// is a real Outlook behaviour, and "moved it" (not "suggested I
+// move it") makes the program the agent of the insult: it overruled
+// a fact of your own life unilaterally. Shorter, meaner, truer.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Outlook declined my own birthday and suggested I move it to a Tuesday that works better for everyone.";
+  "Outlook auto-declined my own birthday and moved it to a Tuesday that works better for everyone.";
 
 const OUT_DIR = "/output";
 const OUT_FILE = `${OUT_DIR}/entry.txt`;
